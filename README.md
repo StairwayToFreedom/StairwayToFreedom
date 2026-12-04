@@ -12,6 +12,10 @@
 
 𝑏𝑜𝑢𝑛𝑑𝑎𝑟𝑦:
 °ɴᴏ ɴsғᴡ
+°ɴᴏ sᴇɴᴅɪɴɢ ᴅᴇᴀᴛʜ ᴛʜʀᴇᴀᴛ/ɢʀᴀᴘᴇ ᴛʜʀᴇᴀᴛs ɪɴ ᴡʜɪᴘᴇʀs
+°ɴᴏ ɪɴsᴜʟᴛs
+°ᴘʀᴇsᴜᴍᴀʟʏ ᴀᴡᴀʀᴇ ᴏғ ʏᴏᴜʀ ᴄᴏɴᴄᴇᴘᴛɪᴏɴs, ʙᴇʜᴀᴠɪᴏʀ, ᴀɴᴅ ʀᴀɴᴅᴏᴍ ʟɪɴᴋs 
+
 
 
 ʀᴇᴀᴅ ᴛʜᴇ ᴄᴀᴜᴛɪᴏɴ ⚠:
@@ -34,10 +38,10 @@
 6.sᴛᴀʟᴋᴇʀs/ᴏʙsᴇssɪᴏɴ ᴅᴏ ɴᴏᴛ ɪɴᴛᴇʀᴀᴄᴛ sᴛʀɪᴄᴛʟʏ 
 ᴏɴᴇ ᴛᴏ ᴛʜʀᴇᴇ ᴘʟs ɢᴇᴛ ᴀ ᴘʀᴏғᴇssɪᴏɴᴀʟ ʜᴇʟᴘ!
 
-7.ʙᴏɴᴜs!:ᴀɴʏ ᴘᴇᴏᴘʟᴇ ᴡʜᴏ ᴍᴀᴋᴇs sᴇxᴜᴀʟ ᴊᴏᴋᴇs ᴀɴᴅ ʟʏɪɴɢ ᴀʙᴏᴜᴛ ʀᴀᴘɪɴɢ ᴛʜᴇᴍsᴇʟᴠᴇs DO NOT INTERACT STRICTLY(I'm aware of someone who normalizing the S.A jokes
+7.:ᴀɴʏ ᴘᴇᴏᴘʟᴇ ᴡʜᴏ ᴍᴀᴋᴇs sᴇxᴜᴀʟ ᴊᴏᴋᴇs ᴀɴᴅ ʟʏɪɴɢ ᴀʙᴏᴜᴛ ʀᴀᴘɪɴɢ ᴛʜᴇᴍsᴇʟᴠᴇs DO NOT INTERACT STRICTLY(I'm aware of someone who normalizing the S.A jokes
 blocks/hides anyone that makes sexual/rape jokes and 18+ clips that they pasted
 
-
+8.sᴜsᴘɪᴄɪᴏᴜs ʟɪɴᴋs sᴇɴᴅ ʙʏ sᴛʀᴀɴɢᴇʀs
 
 ᴠᴏɪᴄᴇʟɪɴᴇs(ᴇxᴛʀᴀ//) 
 "𝓘 𝔀𝓲𝓼𝓱𝓔𝓭 𝓽𝓸 𝓼𝓮𝓮𝓴 𝓽𝓱𝓮 𝓽𝓻𝓾𝓽𝓱..."
