@@ -1,7 +1,7 @@
 ᴘʟs ʀᴇᴀᴅ ʜᴇʀᴇ!
 <img width="600" height="600" alt="3916" src="https://github.com/user-attachments/assets/b31fb6b2-85b7-4c1a-a5c4-3732b86f5889" />
 
-
++ᴍʏ ᴇɴɢʟɪsʜ ᴍᴀʏ ɴᴏᴛ ʙᴇ ᴀᴄᴄᴜʀᴀᴛᴇ sᴏᴍᴇᴛɪᴍᴇs.. 
 
 
 
