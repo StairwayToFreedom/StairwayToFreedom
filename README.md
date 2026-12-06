@@ -1,4 +1,6 @@
 ᴘʟs ʀᴇᴀᴅ ʜᴇʀᴇ!
+<img width="2478" height="2048" alt="4022" src="https://github.com/user-attachments/assets/b2f4f0df-c03f-44dd-a648-11c1d01d8407" />
+
 <img width="600" height="600" alt="3916" src="https://github.com/user-attachments/assets/b31fb6b2-85b7-4c1a-a5c4-3732b86f5889" />
 
 +ᴍʏ ᴇɴɢʟɪsʜ ᴍᴀʏ ɴᴏᴛ ʙᴇ ᴀᴄᴄᴜʀᴀᴛᴇ sᴏᴍᴇᴛɪᴍᴇs.. 
