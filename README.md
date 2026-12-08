@@ -80,3 +80,52 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 𝔗𝔒𝔓 𝔟𝔢𝔞𝔰𝔱 ℜ𝔞𝔱𝔦𝔫𝔤 
+<img width="695" height="441" alt="4042" src="https://github.com/user-attachments/assets/7acdfa4e-62ed-49fb-b8a7-2e4b2f09b3c1" />
+
+
+
+1.𝑆ℎ𝑎𝑑𝑜𝑤 𝑀𝑖𝑙𝑘 𝑎𝑛𝑑 𝑆𝑖𝑙𝑒𝑛𝑡 𝑆𝑎𝑙𝑡
+<img width="250" height="307" alt="4048" src="https://github.com/user-attachments/assets/ded80e15-1e19-47f2-98eb-f191224911d5" />
+
+<img width="295" height="254" alt="4047" src="https://github.com/user-attachments/assets/9291d7c5-1d40-491c-b06f-a3506ffc56d0" />
+
+𝐼 𝑐𝑎𝑛𝑡 𝑐ℎ𝑜𝑜𝑠𝑒 𝑜𝑛𝑒 𝑡ℎ𝑒𝑦 𝑆𝑒𝑒𝑚 𝑃𝑟𝑒𝑡𝑡𝑦 𝐶𝑜𝑚𝑝𝑒𝑡𝑖𝑡𝑖𝑣𝑒 𝑡𝑜 𝑚𝑒.. 𝑠𝑜 𝐼 𝑐ℎ𝑜𝑜𝑠𝑒 𝑏𝑜𝑡ℎ 𝐼 𝑡ℎ𝑖𝑛𝑘 𝐼𝑡 𝑤𝑖𝑙𝑙 𝐵𝑒 𝑜𝑘𝑎𝑦 𝑛𝑜𝑤. 
+
+
+
+
+
+2.𝐸𝑡𝑒𝑟𝑛𝑎𝑙 𝑆𝑢𝑔𝑎𝑟 
+<img width="421" height="350" alt="4049" src="https://github.com/user-attachments/assets/b9b612ae-0110-4df7-811c-cbd50ab873b0" />
+𝑆ℎ𝑒 𝑠𝑒𝑒𝑚𝑠 𝑃𝑟𝑒𝑡𝑡𝑦 𝐼 𝑔𝑢𝑒𝑠𝑠 𝐵𝑢𝑡 𝐴𝑛 𝑂𝑏𝑠𝑒𝑠𝑠𝑒𝑑 𝑜𝑛𝑒 ℎ𝑜𝑤 𝑐𝑟𝑢𝑐𝑖𝑎𝑙 ℎ𝑚𝑚... 
+
+
+
+
+
+3.𝑀𝑦𝑠𝑡𝑖𝑐 𝐹𝑙𝑜𝑢𝑟
+<img width="374" height="391" alt="4050" src="https://github.com/user-attachments/assets/1400b2a5-21d3-4e45-99df-696d5daa4559" />
+𝐵𝑦 ℎ𝑒𝑟 𝐴𝑝𝑎𝑡ℎ𝑖𝑛𝑒𝑠𝑠... 𝑐𝑜𝑟𝑟𝑢𝑝𝑡𝑒𝑑 𝑏𝑦 𝐴𝑡𝑡𝑎𝑐𝑘𝑒𝑟𝑠 𝑜𝑓 𝐺𝑟𝑒𝑒𝑑 𝑌𝑒𝑡 𝐻𝑜𝑤 𝐺𝑟𝑢𝑒𝑠𝑜𝑚𝑒... 𝐺𝑜 𝑓𝑖𝑛𝑑 𝑆𝑜𝑚𝑒𝑜𝑛𝑒 𝑌𝑜𝑢 𝑐𝑎𝑟𝑒 𝑎𝑏𝑜𝑢𝑡
+
+
+
+
+4.𝐵𝑢𝑟𝑛𝑖𝑛𝑔 𝑆𝑝𝑖𝑐𝑒
+<img width="250" height="228" alt="4051" src="https://github.com/user-attachments/assets/0285b6b3-a652-445a-8477-7d7fa2faa054" />
+𝐼'𝑚 𝑠𝑜𝑟𝑟𝑦 𝑤ℎ𝑜'𝑠 𝑡ℎ𝑎𝑡 𝑎𝑔𝑎𝑖𝑛? 
