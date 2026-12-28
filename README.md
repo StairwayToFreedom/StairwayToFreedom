@@ -72,4 +72,4 @@
 - 𝐶𝑜𝑜𝑘𝑖𝑒𝑅𝑢𝑛:𝐾𝑖𝑛𝑔𝑑𝑜𝑚
   <img width="735" height="511" alt="4231" src="https://github.com/user-attachments/assets/1a26b15e-b3d7-4a55-bb65-a4c9b44f032a" />
 
-<details></details>
+</details>
