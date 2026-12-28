@@ -34,3 +34,42 @@
 
 </details>
 <img width="735" height="246" alt="4223" src="https://github.com/user-attachments/assets/f223ffb2-1ae2-4a8e-aea0-b02d387253e6" />
+
+
+
+
+<details>
+<summary>C𝕱𝖆𝖓𝖉𝖔𝖒𝖘🌸◦◦,`°.✽✦✽.◦𝖊𝖙𝖈𝖘..✽✦✽.°`,◦◦
+</summary>
+
+- 𝐴𝑣𝑎𝑡𝑎𝑟:𝑇ℎ𝑒 𝐿𝑎𝑠𝑡 𝐴𝑖𝑟𝑏𝑒𝑛𝑑𝑒𝑟
+
+- <img width="736" height="215" alt="4225" src="https://github.com/user-attachments/assets/40157f85-0d77-457e-b657-21a62896b1d7" />
+
+- 𝐴𝑣𝑎𝑡𝑎𝑟:𝐿𝑒𝑔𝑒𝑛𝑑 𝑜𝑓 𝑘𝑜𝑟𝑟𝑎
+
+- <img width="736" height="414" alt="4228" src="https://github.com/user-attachments/assets/b97382bf-2749-4689-86f7-1d998e958568" />
+
+- 𝐴𝑣𝑎𝑡𝑎𝑟:𝑙𝑒𝑔𝑒𝑛𝑑 𝑜𝑓 𝑎𝑎𝑛𝑔
+
+- <img width="736" height="414" alt="4227" src="https://github.com/user-attachments/assets/d270ce2c-0cb6-4536-9da4-042f2fba0879" />
+
+- 𝐴𝑣𝑎𝑡𝑎𝑟:𝑆𝑒𝑣𝑒𝑛 ℎ𝑎𝑣𝑒𝑛𝑠
+
+- <img width="735" height="414" alt="4229" src="https://github.com/user-attachments/assets/ad573428-9131-4735-9592-cd0c009b558c" />
+
+- 𝑆𝑘𝑖𝑏𝑖𝑑𝑖 𝑡𝑜𝑖𝑙𝑒𝑡 𝑀𝑢𝑙𝑡𝑖 𝑣𝑒𝑟𝑠𝑒.
+
+- <img width="736" height="414" alt="4232" src="https://github.com/user-attachments/assets/61e6db8a-f49a-4486-848b-5d68fe43530e" />
+
+- 𝐶ℎ𝑎𝑖𝑛𝑠𝑎𝑤𝑀𝑎𝑛
+- 𝐶ℎ𝑎𝑖𝑛𝑠𝑎𝑤𝑀𝑎𝑛:𝑅𝑒𝑧𝑒 𝑎𝑟𝑐
+- 𝐶ℎ𝑎𝑖𝑛𝑠𝑎𝑤𝑀𝑎𝑛:𝐴𝑠𝑠𝑎𝑠𝑠𝑖𝑛 𝑎𝑟𝑐
+- 𝐸𝑡𝑐.𝐶𝑜𝑛𝑡𝑟𝑜𝑙 𝑑𝑒𝑣𝑖𝑙 𝑎𝑟𝑐
+
+- <img width="736" height="552" alt="4230" src="https://github.com/user-attachments/assets/e1443d78-0c66-48b3-a310-736003dbb757" />
+
+- 𝐶𝑜𝑜𝑘𝑖𝑒𝑅𝑢𝑛:𝐾𝑖𝑛𝑔𝑑𝑜𝑚
+  <img width="735" height="511" alt="4231" src="https://github.com/user-attachments/assets/1a26b15e-b3d7-4a55-bb65-a4c9b44f032a" />
+
+<details></details>
