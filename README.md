@@ -1,3 +1,6 @@
+<img width="735" height="253" alt="4219" src="https://github.com/user-attachments/assets/f4490476-5125-4955-8f53-724f3d938918" />
+
+
 <details>
   <summary>𝐷𝑛𝑖</summary>
 
@@ -9,6 +12,17 @@
 
 </details>
 
+<img width="735" height="243" alt="4221" src="https://github.com/user-attachments/assets/ab328e16-799a-4b14-8326-f0feec544981" />
+
+
+
+
+
+
+
+
+<img width="735" height="247" alt="4224" src="https://github.com/user-attachments/assets/a45aee25-3e8c-4fc2-889a-a900f343bcf5" />
+
 <details>
   <summary>𝐼𝑛𝑡 𝑊𝐼𝑇𝐻 𝐶𝐴𝑈𝑇𝐼𝑂𝑁𝑆</summary>
 
@@ -19,3 +33,4 @@
     
 
 </details>
+<img width="735" height="246" alt="4223" src="https://github.com/user-attachments/assets/f223ffb2-1ae2-4a8e-aea0-b02d387253e6" />
